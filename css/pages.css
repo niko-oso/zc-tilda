@@ -1054,3 +1054,5 @@
 @media (min-width: 960px) { .listing__intro { margin-top: 120px; } }
 @media (min-width: 640px) and (max-width: 959px) { .listing__intro { margin-top: 104px; font-size: 16px; line-height: 24px; } .listing__intro + .listing__note { margin-top: 32px; } }
 @media (max-width: 639px) { .listing__intro { margin-top: 96px; font-size: 16px; line-height: 24px; } .listing__intro + .listing__note { margin-top: 32px; } }
+/* строка скидки в итоге корзины скрыта, пока скидки нет */
+.sum__rows div[hidden] { display: none; }
